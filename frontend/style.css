@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  background: #f5e6c8;
+  overflow-x: hidden;
+}
+
+
+/* Splash Screen */
+#splash {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  background: #fffdf5;
+}
+
+/* Hide app initially */
+#app {
+  display: none;
+  padding: 20px;
+}
+
+.header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e6d3a3;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  z-index: 1100;
+}
+
+
+/* Hamburger button */
+#menuBtn {
+  position: absolute;
+  left: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+
+/* Sidebar */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 230px;
+  height: 100vh;
+  background: #fffdf5;
+  padding-top: 70px; /* push below header */
+  box-shadow: 3px 0 15px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+#sidebar.show {
+  left: 0;
+}
+
+#sidebar p {
+  padding: 15px 25px;
+  margin: 0;
+  font-size: 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+#sidebar p:hover {
+  background: #f3e3bb;
+}
+
+
+/* Table */
+.table {
+  background: white;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 5px;
+  align-items: center;
+}
+
+#expenseList .row {
+  border-bottom: 1px solid #d6c7a3;
+  padding: 10px 0;
+}
+
+
+.heading {
+  font-weight: bold;
+  border-bottom: 1px solid gray;
+}
+
+.total {
+  border-top: 2px solid #333;
+  margin-top: 5px;
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+
+/* Add Button */
+#addBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 24px;
+  cursor: pointer;
+}

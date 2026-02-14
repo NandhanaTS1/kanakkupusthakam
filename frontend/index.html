@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kanakkupushthakam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div id="splash">
+    <h1>കണക്കുപുസ്തകം</h1>
+  </div>
+
+  <!-- Main App -->
+  <div id="app">
+
+    <!-- Sidebar -->
+   <div id="sidebar">
+  <p>📅 Calendar</p>
+  <p>📊 Graph</p>
+</div>
+
+    <!-- Header -->
+    <div class="header">
+      <span id="menuBtn">☰</span>
+      <span id="todayDate"></span>
+    </div>
+
+    <!-- Expense Table -->
+    <div class="table">
+      <div class="row heading">
+        <div>Expense</div>
+        <div>Amount</div>
+      </div>
+
+      <div id="expenseList"></div>
+
+      <div class="row total">
+        <div>Total</div>
+        <div id="totalAmount">₹0</div>
+      </div>
+    </div>
+
+    <!-- Add Button -->
+    <button id="addBtn">+</button>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
